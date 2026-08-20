@@ -1,0 +1,55 @@
+:root {
+  --text: #ffffff;
+  --accent: #e50914;   /* Netflix-red, used for hero title */
+  --cyan: #f5c518;     /* IMDb-gold, used for subtitle — pairs well with red */
+
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  color: white;
+}
+
+/* Fixed cinematic background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("dune.jpg") center/cover no-repeat;
+  z-index: -2;
+  animation: bgZoom 20s ease-in-out infinite alternate;
+}
+
+/* Dark overlay */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: -1;
+}
+
+@keyframes bgZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.08); }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1, h2, h3 { color: white; }
+a { text-decoration: none; }
