@@ -131,7 +131,7 @@ function Films() {
 const styles = {
   page: { minHeight: "100vh", padding: "90px 20px 40px" },
   header: {
-    display: "flex", justifyContent: "space-between", alignItems: "center",
+    display: "flex", justifyContent: "center", alignItems: "center",
     marginBottom: "16px", flexWrap: "wrap", gap: "10px",
   },
   select: { padding: "8px", borderRadius: "6px", background: "#1a1a1a", color: "#fff", border: "1px solid #333" },
