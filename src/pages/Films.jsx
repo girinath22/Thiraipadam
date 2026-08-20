@@ -129,7 +129,7 @@ function Films() {
 }
 
 const styles = {
-  page: { background: "#0f0f0f", minHeight: "100vh", padding: "90px 20px 40px" },
+  page: { minHeight: "100vh", padding: "90px 20px 40px" },
   header: {
     display: "flex", justifyContent: "space-between", alignItems: "center",
     marginBottom: "16px", flexWrap: "wrap", gap: "10px",
