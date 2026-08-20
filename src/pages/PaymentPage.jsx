@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import upiQR from "../assets/NaviQR.png";
+import { useOrders } from "../context/OrderContext";
 import "./PaymentPage.css";
 
 function PaymentPage() {
   const { state } = useLocation();
   const navigate = useNavigate();
+  const { addOrder } = useOrders();
 
   const [paymentMethod, setPaymentMethod] = useState("upi");
   const [bank, setBank] = useState("");
@@ -21,16 +23,16 @@ function PaymentPage() {
     );
   }
 
-  const { title, poster, type, amount } = state;
+  const { title, poster, type, amount, imdbID } = state;
 
   const handlePayment = (e) => {
     e.preventDefault();
     setIsProcessing(true);
 
-    // Simulated payment — no real transaction happens
     setTimeout(() => {
       setIsProcessing(false);
       setIsSuccess(true);
+      addOrder({ title, poster, type, amount, imdbID });
     }, 1500);
   };
 

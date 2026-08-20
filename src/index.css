@@ -1,7 +1,7 @@
 :root {
-  --text: #ffffff;
-  --accent: #e50914;   /* Netflix-red, used for hero title */
-  --cyan: #f5c518;     /* IMDb-gold, used for subtitle — pairs well with red */
+  --text: #32f1d8;
+  --accent: #f5c518;    /* Netflix-red, used for hero title */
+  --cyan: #32f1d8;     /* IMDb-gold, used for subtitle — pairs well with red */
 
   font-family: system-ui, sans-serif;
   color: var(--text);
@@ -50,6 +50,10 @@ body::after {
   width: 100%;
   min-height: 100vh;
 }
+h1, h2, h3 {
+  color: #32f1d8;
+}
 
-h1, h2, h3 { color: white; }
-a { text-decoration: none; }
+a {
+  text-decoration: none;
+}

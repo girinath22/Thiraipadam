@@ -5,7 +5,7 @@ import { generatePrice } from "../utils/generatePrice";
 const API_URL =
   "https://raw.githubusercontent.com/toedter/movies-demo/master/backend/src/main/resources/static/movie-data/movies-250.json";
 
-const PAGE_SIZE = 8;
+const PAGE_SIZE = 15;
 
 function Films() {
   const [movies, setMovies] = useState([]);
@@ -96,7 +96,7 @@ function Films() {
 
       <input
         type="text"
-        placeholder="Search films by title..."
+        placeholder="🔍Search films by title..."
         value={searchTerm}
         onChange={handleSearchChange}
         style={styles.searchBar}
@@ -127,33 +127,54 @@ function Films() {
     </div>
   );
 }
-
 const styles = {
   page: { minHeight: "100vh", padding: "90px 20px 40px" },
+
   header: {
-    display: "flex", justifyContent: "center", alignItems: "center",
-    marginBottom: "16px", flexWrap: "wrap", gap: "69px",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    gap: "24px",
+    marginBottom: "16px",
+    flexWrap: "wrap",
   },
-  select: { padding: "8px", borderRadius: "6px", background: "#1a1a1a", color: "#fff", border: "1px solid #333" },
+
+  select: {
+    padding: "8px",
+    borderRadius: "6px",
+    background: "#1a1a1a",
+    color: "#fff",
+    border: "1px solid #333",
+  },
+
   searchBar: {
-  width: "100%",
-  maxWidth: "400px",
-  padding: "10px 14px",
-  borderRadius: "8px",
-  border: "1px solid #333",
-  background: "#1a1a1a",
-  color: "#fff",
-  fontSize: "0.95rem",
-  marginBottom: "24px",
-  display: "block",
-  margin: "0 auto 24px",   // centers it horizontally
-  textAlign: "center",      // centers the typed text/placeholder too
-},
-  grid: { display: "flex", flexWrap: "wrap", gap: "16px", justifyContent: "center" },
+    width: "100%",
+    maxWidth: "400px",
+    padding: "10px 14px",
+    borderRadius: "8px",
+    border: "1px solid #333",
+    background: "#1a1a1a",
+    color: "#fff",
+    fontSize: "0.95rem",
+    margin: "0 auto 24px",
+    display: "block",
+    textAlign: "center",
+  },
+
+  grid: {
+    display: "flex",
+    flexWrap: "wrap",
+    gap: "16px",
+    justifyContent: "center",
+  },
+
   showMoreBtn: {
-    padding: "10px 28px", background: "#e50914", color: "#fff",
-    border: "none", borderRadius: "6px", cursor: "pointer", fontSize: "0.95rem",
+    padding: "10px 28px",
+    background: "#e50914",
+    color: "#fff",
+    border: "none",
+    borderRadius: "6px",
+    cursor: "pointer",
+    fontSize: "0.95rem",
   },
 };
-
-export default Films;

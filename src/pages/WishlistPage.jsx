@@ -22,8 +22,8 @@ function WishlistPage() {
 }
 
 const styles = {
-  page: { background: "#0f0f0f", minHeight: "100vh", padding: "90px 20px 40px" },
-  heading: { color: "#fff", marginBottom: "20px" },
+  page: {  minHeight: "100vh", padding: "90px 20px 40px" },
+  heading: { color: "#f5c518", marginBottom: "20px" },
   empty: { color: "#aaa" },
   grid: { display: "flex", flexWrap: "wrap", gap: "16px", justifyContent: "center" },
 };

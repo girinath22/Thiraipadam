@@ -16,7 +16,7 @@
 .footer-brand {
   font-size: 1.3rem;
   font-weight: 700;
-  color: #fff;
+  color: #32f1d8;
 }
 
 .footer-brand span {
@@ -37,7 +37,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #fff;
+  color: #32f1d8;
   font-size: 0.9rem;
   font-weight: 500;
   padding: 8px 18px;

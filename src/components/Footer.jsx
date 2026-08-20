@@ -9,11 +9,11 @@ function Footer() {
         </p>
 
         <p className="footer-credit">
-          Presented by <span>Dark Entertainment</span>
+          Presented by <span>GenZ Pasanga</span>
         </p>
 
         <a
-          href="https://www.instagram.com/YOUR_USERNAME_HERE"
+          href="https://www.instagram.com/genzpasanga"
           target="_blank"
           rel="noopener noreferrer"
           className="footer-insta"
