@@ -27,7 +27,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background: url("dune.jpg") center/cover no-repeat;
+  background: url("/dune.jpg") center/cover no-repeat;
   z-index: -2;
   animation: bgZoom 20s ease-in-out infinite alternate;
 }
