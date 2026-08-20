@@ -1,0 +1,22 @@
+.film-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.film-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(229, 9, 20, 0.35);
+}
+
+.film-card:hover .poster-img {
+  transform: scale(1.08);
+}
+
+.poster-img-wrap {
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+.poster-img {
+  transition: transform 0.4s ease;
+}

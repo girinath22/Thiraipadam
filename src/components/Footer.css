@@ -1,0 +1,58 @@
+.footer {
+  padding: 30px 20px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.75);
+  position: relative;
+  z-index: 2;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.footer-brand span {
+  color: var(--accent);
+}
+
+.footer-credit {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer-credit span {
+  color: var(--cyan);
+  font-weight: 600;
+}
+
+.footer-insta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  transition: all 0.25s ease;
+}
+
+.footer-insta:hover {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  border-color: transparent;
+}
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 6px;
+}
