@@ -45,3 +45,33 @@
   background: #ffb703;
   opacity: 0.85;
 }
+
+.featured-section {
+  padding: 20px 30px 80px;
+}
+
+.featured-heading {
+  color: var(--accent, #e50914);
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 28px;
+}
+
+.featured-status {
+  color: #aaa;
+  text-align: center;
+}
+
+.featured-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.view-all-wrap {
+  text-align: center;
+  margin-top: 36px;
+}
