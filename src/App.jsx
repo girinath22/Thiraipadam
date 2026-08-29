@@ -6,10 +6,11 @@ import Films from "./pages/Films";
 import PaymentPage from "./pages/PaymentPage";
 import WishlistPage from "./pages/WishlistPage";
 import ProfilePage from "./pages/ProfilePage";
-
+import CustomCursor from "./components/CustomCursor";
 function App() {
   return (
     <MemoryRouter>
+      <CustomCursor />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
